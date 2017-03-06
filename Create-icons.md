@@ -1,4 +1,4 @@
-The **Icons file structure** can easily created using [ImageMagick](https://www.imagemagick.org/script/index.php):
+The **Icons file structure** can be easily created using [ImageMagick](https://www.imagemagick.org/script/index.php):
 
 ```bash
 #!/bin/bash
